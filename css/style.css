@@ -278,6 +278,19 @@ a { color: inherit; text-decoration: none; }
   height: auto;
 }
 
+/* Product screenshot media (CheckPoint) */
+.tile__media--showcase {
+  align-items: center;
+  justify-content: center;
+  background: #f4f1ea;
+  padding: 20px;
+}
+.tile__showcase-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .tile__body {
   padding: 32px;
   display: flex;
@@ -409,17 +422,5 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 28px;
-}
-.footer__links a {
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--text);
-  padding-bottom: 3px;
-  border-bottom: 1px solid transparent;
-  transition: border-color .2s, color .2s;
-}
-.footer__links a:hover {
-  border-color: var(--gold);
-  color: var(--gold);
+  gap: 16px;
 }
